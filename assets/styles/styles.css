@@ -1,12 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
 
+html {
+  height: 100%;
+}
+
 body {
   font-family: 'Inter', Tahoma, Geneva, Verdana, sans-serif;
   background: #02000d;
   background: linear-gradient(180deg, #02000d 0%, #06064d 50%, #000fb3 100%);
   min-height: 100vh;
-  background-repeat: no-repeat;font-size: 32px;
+  background-repeat: no-repeat;
+  font-size: 32px;
+  display: flex;
+  flex-direction: column;
 }
 
 h1,
@@ -24,7 +31,7 @@ header {
   justify-content: center;
   text-align: center;
   margin: 1.25rem 0.625rem 0rem;
-  
+
   h1 {
     font-size: 2rem;
   }
@@ -61,11 +68,11 @@ section {
   }
 
   .bi:hover {
-  transform: scale(1.05);
-  transition: 0.3s ease-in-out;
-  background-color: #000fb3;
-  border: 0.0625rem solid #fff;
-}
+    transform: scale(1.05);
+    transition: 0.3s ease-in-out;
+    background-color: #000fb3;
+    border: 0.0625rem solid #fff;
+  }
 }
 
 div {
@@ -98,11 +105,11 @@ div {
   }
 
   .btn:hover {
-  transform: scale(1.05);
-  transition: 0.3s ease-in-out;
-  background-color: #000fb3;
-  border: 0.0625rem solid #fff;
-}
+    transform: scale(1.05);
+    transition: 0.3s ease-in-out;
+    background-color: #000fb3;
+    border: 0.0625rem solid #fff;
+  }
 
   #res {
     color: #000fb3;
@@ -118,8 +125,25 @@ div {
   }
 }
 
+footer {
+  margin-top: auto; /* empurra o footer para o fim */
+  margin-bottom: 0;
+  padding: 1rem;
+
+  p {
+    font-size: .875rem;
+    text-align: center;
+
+    a {
+      color: #c2d3ff;
+      font-size: .875rem;
+    }
+  }
+}
+
 @media (min-width: 768px) {
-  header, section {
+  header,
+  section {
     margin: 1.25rem;
   }
 
@@ -143,7 +167,8 @@ div {
 }
 
 @media (min-width: 992px) {
-  header, section {
+  header,
+  section {
     margin: 1.5rem;
   }
 
@@ -167,7 +192,8 @@ div {
 }
 
 @media (min-width: 1200px) {
-  header, section {
+  header,
+  section {
     margin: 1.75rem;
   }
 
@@ -191,7 +217,8 @@ div {
 }
 
 @media (min-width: 1400px) {
-  header, section {
+  header,
+  section {
     margin: 2rem;
   }
 
