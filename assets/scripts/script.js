@@ -1,8 +1,8 @@
 // Variáveis Globais e Seleção de Elementos
 const scaleTitle = document.getElementById('fToC');
+const toggleButton = document.getElementById('toggleScale');
 const tempInput = document.getElementById('temp');
 const resultDiv = document.getElementById('res');
-const toggleButton = document.getElementById('toggleScale');
 
 // Estado Atual da Conversão
 let isFahrenheitToCelsius = true;
@@ -47,13 +47,14 @@ tempInput.addEventListener('blur', function() {
  * Converte a temperatura baseado no estado atual
  */
 function convert() {
-  const tempValue = Number(tempInput.value);
-
-  // Valida se o usuário realmente digitou um número, por segurança
-  if (isNaN(tempValue)) {
-    resultDiv.innerHTML = '<p>Por favor, insira um valor válido.</p>';
+  
+  // Valida se o campo não está vazio
+  if (!tempInput.value.trim()) {
+    resultDiv.innerHTML = '<p>Por favor, insira um valor válido!</p>';
     return;
   }
+
+  const tempValue = Number(tempInput.value);
 
   let result;
   let outputUnit;
